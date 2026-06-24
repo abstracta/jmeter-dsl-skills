@@ -1,0 +1,23 @@
+# Local dev artifacts
+target/
+*.class
+
+# macOS
+.DS_Store
+
+# Claude Code local config and workspaces
+.claude/settings.json
+.claude/skills/*-workspace/
+.claude/skills/*/evals/
+
+# Skill creation tooling
+.agents/
+
+# Local test projects and eval data
+src/
+evals/
+pom.xml
+test.jmx
+
+# Internal GitHub tooling
+.github/
